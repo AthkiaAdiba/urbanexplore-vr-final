@@ -143,7 +143,7 @@ or community workshops.
 2. Open the project folder:
 
    ```bash
-   cd urbanexplore-vr
+   cd urbanexplore-vr-final
    ```
 
 3. Open `index.html` using VS Code Live Server,
