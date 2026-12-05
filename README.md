@@ -137,7 +137,7 @@ or community workshops.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/AthkiaAdiba/urbanexplore-vr.git
+   git clone https://github.com/AthkiaAdiba/urbanexplore-vr-final.git
    ```
 
 2. Open the project folder:
