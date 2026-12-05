@@ -12,7 +12,7 @@ participation.
 
 ## Live Demonstration
 
-[Explore UrbanExplore VR](https://urbanexplore-vr.vercel.app)
+[Explore UrbanExplore VR](https://urbanexplore-vr-final.vercel.app)
 
 ## Background and Motivation
 
